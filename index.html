@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guss the number</title>
+</head>
+<body>
+    <h1>Guss the Number </h1>
+    <input id="one">
+    <button onclick="change()">check</button>
+    <p id="two">You are wrong/Right</p>
+    <p id="three"> score:10</p>
+
+    <script>
+        var one=document.getElementById("one")
+        var two=document.getElementById("two")
+        var randomNumber = Math.floor(Math.random()*10)+1
+        var three=10
+
+
+        function change()
+        {
+            var enternumber=one.value
+
+            if(randomNumber==enternumber)
+            {
+
+                console.log("Right")
+                two.textContent= "Right"
+                alert("YOU WON")
+            }
+            else
+            {
+              
+               three=three-1
+               three.textContent="score:"+three
+               two.textContent ="wrong"
+
+            }
+        }
+    </script>
+</body>
+</html>
